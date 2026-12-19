@@ -1,5 +1,5 @@
 # 🗺️ TutaMaps — Intelligent Pedestrian Navigation & Heat-Safe Routes
-> **Smart Move Hackathon 2026 | Team Quantuxx · KIT Coimbatore (Kalaignarkarunanidhi Institute of Technology)**  
+> **SDG 10 ("Reduced Inequalities") | Team Quantuxx · KIT Coimbatore (Kalaignarkarunanidhi Institute of Technology)**  
 > **Live Prototype:** [https://tutamaps.vercel.app](https://tutamaps.vercel.app) · **Local Host:** `http://localhost:5500`
 
 ---
@@ -23,7 +23,7 @@ TutaMaps is a **pedestrian-first, open-source walking navigation system** tailor
 
 ```mermaid
 flowchart TD
-    User["🚶 Pedestrian / Hackathon Judge"] --> UI["🖥️ TutaMaps Web App (Leaflet + PWA)"]
+    User["🚶 Pedestrian / User"] --> UI["🖥️ TutaMaps Web App (Leaflet + PWA)"]
     
     subgraph Core_Engines["⚡ Real-Time Intelligence Engines"]
         SunCalcEngine["☀️ SunCalc Solar Engine\n(Live Solar Altitude & Shadow Angles)"]
@@ -50,7 +50,7 @@ flowchart TD
 
 ---
 
-## 🌟 Key Features Built for the Hackathon
+## 🌟 Key Features
 
 | Feature | Description | Differentiator |
 |---|---|---|
@@ -100,4 +100,4 @@ Open **[http://localhost:5500](http://localhost:5500)** in your browser.
 * **Ritthin J**
 * **Bhavana N**
 
-*Built at Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore for the Smart Move Hackathon.*
+*Built at Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore for SDG 10 ("Reduced Inequalities").*
