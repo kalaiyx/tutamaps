@@ -101,4 +101,4 @@ Open **[http://localhost:5500](http://localhost:5500)** in your browser.
 * **Bhavana N**
   
 
-*Built at Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore for SDG 10 ("Reduced Inequalities").*
+*Built at Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore for Hackathon 5.0 .*
