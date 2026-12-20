@@ -97,7 +97,8 @@ Open **[http://localhost:5500](http://localhost:5500)** in your browser.
 * **Kalaiyarasu K** (Lead)
 * **Keerthana S.J**
 * **Pavithra K**
-* **Harshavardhan S**
+* **Ritthin J**
+* **Bhavana N**
   
 
 *Built at Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore for SDG 10 ("Reduced Inequalities").*
