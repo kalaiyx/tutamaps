@@ -1,8 +1,6 @@
 # 🗺️ TutaMaps — Intelligent Pedestrian Navigation & Comfort-First Walking Routes
 
-> **International Hackathon 5.0 — Final Round | Domain 1: Open Challenge Solutions**  
-> **Organized by:** Kalaignarkarunanidhi Institute of Technology (KIT), Coimbatore, India · with **ECLearnix EdTech LLC, USA**  
-> **Team:** **Quantuxx** · **Tagline:** *Walk Smart. Live Safe.*  
+> **Tagline:** *Walk Smart. Live Safe.*  
 > **Live Prototype:** [https://tutamaps.vercel.app](https://tutamaps.vercel.app) · **Local Host:** `http://localhost:5500`
 
 ---
@@ -205,20 +203,4 @@ Or try the live prototype directly at **[https://tutamaps.vercel.app](https://tu
 
 ---
 
-## 👥 Team Quantuxx · International Hackathon 5.0
-
-**Domain 1 — Open Challenge Solutions**  
-**Institution:** Kalaignar Karunanidhi Institute of Technology (KIT), Coimbatore, Tamil Nadu, India
-
-| S.No | Hackathon ID | Team Member | Role | Designation |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | `ECLIH5O0101` | **Kalaiyarasu K** | SPOC / Team Lead | UG Student |
-| 2 | `ECLIH5O1472` | **Bhavana N** | Research Analyst | UG Student |
-| 3 | `ECLIH5O1411` | **Ritthin J** | Developer | UG Student |
-| 4 | `ECLIH5O1486` | **Keerthana S.J** | Tester | UG Student |
-| 5 | `ECLIH5O1505` | **Pavithra V** | Documentation Lead | UG Student |
-
----
-
-*Built by **Team Quantuxx** at Kalaignar Karunanidhi Institute of Technology (KIT), Coimbatore, for **International Hackathon 5.0 — Final Round** (with **ECLearnix EdTech LLC, USA**).*  
 ***Smarter Navigation. A Safer Tomorrow.***
